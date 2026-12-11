@@ -1,0 +1,9 @@
+build/
+cmake-build-*/
+smart_parking
+smart_parking.exe
+reports/
+*.o
+.vscode/
+.idea/
+.dist
