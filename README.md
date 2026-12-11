@@ -386,7 +386,7 @@ If you found this interesting, a ⭐ would be appreciated!
 
 **Md. Imranul Haque**  
 GitHub: [@mr-imran-haq](https://github.com/mr-imran-haq)  
-Repository: [github.com/mr-imran-haq/smart-parking](https://github.com/mr-imran-haq/smart-parking)
+Repository: [github.com/mr-imran-haq/smart-parking-](https://github.com/mr-imran-haq/smart-parking-)
 
 ## 📌 Project Information
 
